@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@400;600;700&display=swap");
+
+/* BODY = regras globais */
+body {
+  margin: 0;               /* <- ISSO é o pulo do gato */
+  background-color: #f5f7fb;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+
+/* HEADERS */
+h1, h2, h3 {
+  font-family: "Poppins", sans-serif;
+  color: #111827;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 400;
+  color: #374151;
+}
+
+h3 {
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+/* LINKS */
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* IMAGE */
+img {
+  width: 150px;
+  border-radius: 10px;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0 20px;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
+
+.btn {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+  color: white;
+  text-decoration: none;
+}
